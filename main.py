@@ -1,5 +1,5 @@
-def main():
-    print("waltd3-mcp is ready")
+from waltd3_mcp.server import mcp
+
 
 if __name__ == "__main__":
-    main()
+    mcp.run(transport="stdio")
