@@ -1,0 +1,18 @@
+[project]
+name = "waltd3-mcp"
+version = "0.1.0"
+description = "Minimal local MCP"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "ruff>=0.15.10",
+]
+
+[tool.uv]
+package = true
